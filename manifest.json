@@ -1,0 +1,8 @@
+{
+  "name": "Food Shop",
+  "short_name": "Mahan Food",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFA500",
+  "theme_color": "#FFA500"
+}
